@@ -1,28 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Baxter McCarthy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --navy:   #0D1B2A;
-      --slate:  #1E3A5F;
-      --panel:  #142237;
-      --white:  #F0F4F8;
-      --muted:  #8BA3BE;
-      --accent: #3B82F6;
-      --teal:   #2DD4BF;
-      --mono:   'JetBrains Mono', monospace;
-      --sans:   'Inter', sans-serif;
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
-    html { scroll-behavior: smooth; }
+    :root {
+      --navy: #0D1B2A;
+      --slate: #1E3A5F;
+      --panel: #142237;
+      --white: #F0F4F8;
+      --muted: #8BA3BE;
+      --accent: #3B82F6;
+      --teal: #2DD4BF;
+      --mono: 'JetBrains Mono', monospace;
+      --sans: 'Inter', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       background: var(--navy);
@@ -36,7 +47,9 @@
     /* ── NAV ── */
     nav {
       position: fixed;
-      top: 0; left: 0; right: 0;
+      top: 0;
+      left: 0;
+      right: 0;
       z-index: 100;
       display: flex;
       align-items: center;
@@ -69,7 +82,9 @@
       transition: color 0.2s;
     }
 
-    .nav-links a:hover { color: var(--white); }
+    .nav-links a:hover {
+      color: var(--white);
+    }
 
     /* ── HERO ── */
     .hero {
@@ -81,7 +96,9 @@
       margin: 0 auto;
     }
 
-    .hero-inner { max-width: 700px; }
+    .hero-inner {
+      max-width: 700px;
+    }
 
     .terminal-prompt {
       font-family: var(--mono);
@@ -108,7 +125,9 @@
       margin-bottom: 1.5rem;
     }
 
-    .hero-name span { color: var(--accent); }
+    .hero-name span {
+      color: var(--accent);
+    }
 
     .hero-bio {
       font-family: var(--sans);
@@ -142,7 +161,9 @@
       color: #fff;
     }
 
-    .btn-primary:hover { background: #2563EB; }
+    .btn-primary:hover {
+      background: #2563EB;
+    }
 
     .btn-outline {
       background: transparent;
@@ -230,7 +251,9 @@
       transition: color 0.2s;
     }
 
-    .project-links a:hover { color: var(--accent); }
+    .project-links a:hover {
+      color: var(--accent);
+    }
 
     .project-name {
       font-family: var(--mono);
@@ -299,14 +322,16 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(0,0,0,0.6);
+      background: rgba(0, 0, 0, 0.6);
       z-index: 200;
       align-items: center;
       justify-content: center;
       padding: 1rem;
     }
 
-    .modal-overlay.open { display: flex; }
+    .modal-overlay.open {
+      display: flex;
+    }
 
     .modal {
       background: var(--panel);
@@ -339,7 +364,9 @@
       color: var(--teal);
     }
 
-    .field input, .field textarea, .field select {
+    .field input,
+    .field textarea,
+    .field select {
       background: var(--navy);
       border: 1px solid rgba(59, 130, 246, 0.2);
       border-radius: 4px;
@@ -354,13 +381,20 @@
     }
 
     .field input::placeholder,
-    .field textarea::placeholder { color: var(--muted); opacity: 0.6; }
+    .field textarea::placeholder {
+      color: var(--muted);
+      opacity: 0.6;
+    }
 
     .field input:focus,
     .field textarea:focus,
-    .field select:focus { border-color: var(--accent); }
+    .field select:focus {
+      border-color: var(--accent);
+    }
 
-    .field select option { background: var(--navy); }
+    .field select option {
+      background: var(--navy);
+    }
 
     .modal-actions {
       display: flex;
@@ -390,7 +424,8 @@
 
     .skill-chip::before {
       content: '';
-      width: 6px; height: 6px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--teal);
       flex-shrink: 0;
@@ -429,7 +464,9 @@
       transition: color 0.2s;
     }
 
-    .contact-link:hover { color: var(--white); }
+    .contact-link:hover {
+      color: var(--white);
+    }
 
     .contact-link .cl-icon {
       width: 30px;
@@ -458,275 +495,299 @@
 
     /* ── RESPONSIVE ── */
     @media (max-width: 600px) {
-      nav { padding: 1rem 1.25rem; }
-      .hero, section { padding-left: 1.25rem; padding-right: 1.25rem; }
-      .nav-links { gap: 1.25rem; }
+      nav {
+        padding: 1rem 1.25rem;
+      }
+
+      .hero,
+      section {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+      }
+
+      .nav-links {
+        gap: 1.25rem;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .project-card { transition: none; }
+      .project-card {
+        transition: none;
+      }
     }
   </style>
 </head>
+
 <body>
 
-<!-- NAV -->
-<nav>
-  <span class="nav-logo">Daniel McCarthy Portfolio</span>
-  <ul class="nav-links">
-    <li><a href="#projects">projects</a></li>
-    <li><a href="#skills">skills</a></li>
-    <li><a href="#contact">contact</a></li>
-  </ul>
-</nav>
+  <!-- NAV -->
+  <nav>
+    <span class="nav-logo">Daniel McCarthy Portfolio</span>
+    <ul class="nav-links">
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </nav>
 
-<!-- HERO -->
-<div class="hero">
-  <div class="hero-inner">
-    <div class="terminal-prompt">baxtermc.dev — Inspiring Baseball Analyst</div>
-    <h1 class="hero-name">Daniel Baxter <br><span>McCarthy</span></h1>
-    <p class="hero-bio">
-      I build things for the web. Here you'll find projects I've worked on.
-    </p>
-    <div class="hero-links">
-      <a class="btn btn-primary" href="#projects">View projects</a>
-      <a class="btn btn-outline" href="#contact">Get in touch</a>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="terminal-prompt">baxtermc.dev — Inspiring Baseball Analyst</div>
+      <h1 class="hero-name">Daniel Baxter <br><span>McCarthy</span></h1>
+      <p class="hero-bio">
+        I build things for the web. Here you'll find projects I've worked on.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-outline" href="#contact">Get in touch</a>
+      </div>
     </div>
   </div>
-</div>
 
-<div class="divider"></div>
+  <div class="divider"></div>
 
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-label">// work</div>
-  <div class="section-title">Projects</div>
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">// work</div>
+    <div class="section-title">Projects</div>
 
-  <div class="projects-grid" id="projects-grid">
+    <div class="projects-grid" id="projects-grid">
 
-    <!-- Example project 1 -->
-    <div class="project-card">
-      <div class="project-meta">
-        <span class="project-lang">R</span>
-        <div class="project-links">
-          <a href="https://github.com/Baxtermcc/milb-pitching-prospects"
-          target="_blank">
-          GitHub</a>
-          <a href="#"></a>
+      <!-- Example project 1 -->
+      <div class="project-card">
+        <div class="project-meta">
+          <span class="project-lang">R</span>
+          <div class="project-links">
+            <a href="https://github.com/Baxtermcc/milb-pitching-prospects" target="_blank">
+              GitHub</a>
+            <a href="#"></a>
+          </div>
+        </div>
+        <div class="project-name">MiLB Pitching Prospect Look At</div>
+        <div class="project-desc">A look at 2023-2026 minor league pitching data using linear regression to find
+          similiarity scores for MiLB and MLB pitchers and oppurtnities to make the big leagues</div>
+        <div class="project-tags">
         </div>
       </div>
-      <div class="project-name">MiLB Pitching Prospect Look At</div>
-      <div class="project-desc">A look at 2023-2026 minor league pitching data using linear regression to find similiarity scores for MiLB and MLB pitchers and oppurtnities to make the big leagues</div>
-      <div class="project-tags">
-      </div>
-    </div>
 
-    <!-- Example project 2 -->
-    <div class="project-card">
-      <div class="project-meta">
-        <span class="project-lang">R</span>
-        <div class="project-links">
-         <a href="https://github.com/Baxtermcc/force-plate-dashboard"
-          target="_blank">
-          GitHub
-          </a>      
+      <!-- Example project 2 -->
+      <div class="project-card">
+        <div class="project-meta">
+          <span class="project-lang">R</span>
+          <div class="project-links">
+            <a href="https://github.com/Baxtermcc/force-plate-dashboard" target="_blank">
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="project-name">Force Plate Data Dashboard</div>
+        <div class="project-desc">Created a R Shiny App, that summarized athletes force plate data allowing coaches and
+          athletes to better apply data into lifting programs</div>
+        <div class="project-tags">
         </div>
       </div>
-      <div class="project-name">Force Plate Data Dashboard</div>
-      <div class="project-desc">Created a R Shiny App, that summarized athletes force plate data allowing coaches and athletes to better apply data into lifting programs</div>
-      <div class="project-tags">
-      </div>
-    </div>
 
-    <!-- Example project 3 -->
-    <div class="project-card">
-      <div class="project-meta">
-        <span class="project-lang">R</span>
-        <div class="project-links">
-          <a href="https://github.com/Baxtermcc/mlb-home-run-analysis"
-            target="_blank">
-            GitHub
-              </a>
-          <a href="#">
-          </a>
+      <!-- Example project 3 -->
+      <div class="project-card">
+        <div class="project-meta">
+          <span class="project-lang">R</span>
+          <div class="project-links">
+            <a href="https://github.com/Baxtermcc/mlb-home-run-analysis" target="_blank">
+              GitHub
+            </a>
+            <a href="#">
+            </a>
+          </div>
+        </div>
+        <div class="project-name">Over/Underperfomance for MLB HR Numbers</div>
+        <div class="project-desc">Used Linear Regression and R^2 values to find what metrics leads to over or
+          underperfomance within Homerun numbers. Presented as final project for class.</div>
+        <div class="project-tags">
         </div>
       </div>
-      <div class="project-name">Over/Underperfomance for MLB HR Numbers</div>
-      <div class="project-desc">Used Linear Regression and R^2 values to find what metrics leads to over or underperfomance within Homerun numbers. Presented as final project for class.</div>
-      <div class="project-tags">
-      </div>
-    </div>
 
- <!-- Example project 4 -->
-    <div class="project-card">
-      <div class="project-meta">
-        <span class="project-lang">PDF</span>
-        <div class="project-links">
-          <a href="https://github.com/Baxtermcc/scouting_reports"
-            target="_blank">
-            GitHub
-              </a>
-          <a href="#">
-          </a>
+      <!-- Example project 4 -->
+      <div class="project-card">
+        <div class="project-meta">
+          <span class="project-lang">PDF</span>
+          <div class="project-links">
+            <a href="https://github.com/Baxtermcc/scouting_reports" target="_blank">
+              GitHub
+            </a>
+            <a href="#">
+            </a>
+          </div>
+        </div>
+        <div class="project-name">Example Scouting Reports</div>
+        <div class="project-desc">Types of scouting reports that were created for work with the Northshore Navigators
+        </div>
+        <div class="project-tags">
         </div>
       </div>
-      <div class="project-name">Example Scouting Reports</div>
-      <div class="project-desc">Types of scouting reports that were created for work with the Northshore Navigators</div>
-      <div class="project-tags">
+
+      <!-- Example project 5 -->
+      <div class="project-card">
+        <div class="project-meta">
+          <span class="project-lang">Python</span>
+          <div class="project-links">
+            <a href="https://github.com/Baxtermcc/hitting-analysis" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="project-name">xwOBA and Depth of Contact Analysis</div>
+        <div class="project-desc">Built a k-nearest neighbors xwOBA model from exit velocity and launch angle, and
+          mapped each hitter's contact point, exit velocity and batted-ball direction using anonymized TrackMan data.
+          Created for a Sports Stat internship.</div>
+        <div class="project-tags"></div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">// stack</div>
+    <div class="section-title">Skills</div>
+
+    <div class="skills-grid">
+      <div class="skill-chip">R</div>
+      <div class="skill-chip">SQL</div>
+      <div class="skill-chip">Python</div>
+      <div class="skill-chip">Git</div>
+      <div class="skill-chip">Rapsodo</div>
+      <div class="skill-chip">Trackman</div>
+      <div class="skill-chip">Force Plates</div>
+      <!-- <div class="skill-chip">Linux</div> -->
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">// reach out</div>
+    <div class="section-title">Contact</div>
+
+    <div class="contact-inner">
+      <p>Available for internships, side projects, and collaborations. The best way to reach me is by email — I usually
+        respond within a day.</p>
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:baxtermcc91@gmail.com">
+          <span class="cl-icon">✉</span>
+          baxtermcc91@gmail.com
+        </a>
+        <a class="contact-link" href="https://github.com/baxtermcc" target="_blank" rel="noopener">
+          <span class="cl-icon">⌥</span>
+          github.com/baxtermcc
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/daniel-b-mccarthy/" target="_blank" rel="noopener">
+          <span class="cl-icon">↗</span>
+          linkedin.com/in/daniel-b-mccarthy/
+        </a>
       </div>
     </div>
+  </section>
 
-    <!-- Add new project card -->
-    <div class="project-card add-card" id="add-project-btn">
-      <div class="add-icon">＋</div>
-      <div class="add-label">Add a project</div>
-    </div>
+  <!-- FOOTER -->
+  <footer>
+    Built by Baxter McCarthy · 2026
+  </footer>
 
-  </div>
-</section>
+  <!-- ADD PROJECT MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-title" id="modal-title">// new project</div>
 
-<div class="divider"></div>
+      <div class="field">
+        <label for="p-name">Project name</label>
+        <input id="p-name" type="text" placeholder="my-project" />
+      </div>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-label">// stack</div>
-  <div class="section-title">Skills</div>
+      <div class="field">
+        <label for="p-lang">Language</label>
+        <select id="p-lang">
+          <option value="Python">Python</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="TypeScript">TypeScript</option>
+          <option value="Rust">Rust</option>
+          <option value="Go">Go</option>
+          <option value="C++">C++</option>
+          <option value="Java">Java</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
 
-  <div class="skills-grid">
-    <div class="skill-chip">R</div>
-    <div class="skill-chip">SQL</div>
-    <div class="skill-chip">Python</div>
-    <div class="skill-chip">Git</div>
-    <div class="skill-chip">Rapsodo</div>
-    <div class="skill-chip">Trackman</div>
-    <div class="skill-chip">Force Plates</div>
-    <!-- <div class="skill-chip">Linux</div> -->
-  </div>
-</section>
+      <div class="field">
+        <label for="p-desc">Description</label>
+        <textarea id="p-desc" rows="3" placeholder="What does it do?"></textarea>
+      </div>
 
-<div class="divider"></div>
+      <div class="field">
+        <label for="p-tags">Tags (comma-separated)</label>
+        <input id="p-tags" type="text" placeholder="React, API, Node.js" />
+      </div>
 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-label">// reach out</div>
-  <div class="section-title">Contact</div>
+      <div class="field">
+        <label for="p-github">GitHub URL (optional)</label>
+        <input id="p-github" type="url" placeholder="https://github.com/..." />
+      </div>
 
-  <div class="contact-inner">
-    <p>Available for internships, side projects, and collaborations. The best way to reach me is by email — I usually respond within a day.</p>
-    <div class="contact-links">
-      <a class="contact-link" href="mailto:baxtermcc91@gmail.com">
-        <span class="cl-icon">✉</span>
-        baxtermcc91@gmail.com
-      </a>
-      <a class="contact-link" href="https://github.com/baxtermcc" target="_blank" rel="noopener">
-        <span class="cl-icon">⌥</span>
-        github.com/baxtermcc
-      </a>
-      <a class="contact-link" href="https://www.linkedin.com/in/daniel-b-mccarthy/" target="_blank" rel="noopener">
-        <span class="cl-icon">↗</span>
-        linkedin.com/in/daniel-b-mccarthy/
-      </a>
-    </div>
-  </div>
-</section>
+      <div class="field">
+        <label for="p-live">Live URL (optional)</label>
+        <input id="p-live" type="url" placeholder="https://..." />
+      </div>
 
-<!-- FOOTER -->
-<footer>
-  Built by Baxter McCarthy · 2026
-</footer>
-
-<!-- ADD PROJECT MODAL -->
-<div class="modal-overlay" id="modal-overlay">
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-title" id="modal-title">// new project</div>
-
-    <div class="field">
-      <label for="p-name">Project name</label>
-      <input id="p-name" type="text" placeholder="my-project" />
-    </div>
-
-    <div class="field">
-      <label for="p-lang">Language</label>
-      <select id="p-lang">
-        <option value="Python">Python</option>
-        <option value="JavaScript">JavaScript</option>
-        <option value="TypeScript">TypeScript</option>
-        <option value="Rust">Rust</option>
-        <option value="Go">Go</option>
-        <option value="C++">C++</option>
-        <option value="Java">Java</option>
-        <option value="Other">Other</option>
-      </select>
-    </div>
-
-    <div class="field">
-      <label for="p-desc">Description</label>
-      <textarea id="p-desc" rows="3" placeholder="What does it do?"></textarea>
-    </div>
-
-    <div class="field">
-      <label for="p-tags">Tags (comma-separated)</label>
-      <input id="p-tags" type="text" placeholder="React, API, Node.js" />
-    </div>
-
-    <div class="field">
-      <label for="p-github">GitHub URL (optional)</label>
-      <input id="p-github" type="url" placeholder="https://github.com/..." />
-    </div>
-
-    <div class="field">
-      <label for="p-live">Live URL (optional)</label>
-      <input id="p-live" type="url" placeholder="https://..." />
-    </div>
-
-    <div class="modal-actions">
-      <button class="btn btn-outline" id="modal-cancel">Cancel</button>
-      <button class="btn btn-primary" id="modal-add">Add project</button>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="modal-cancel">Cancel</button>
+        <button class="btn btn-primary" id="modal-add">Add project</button>
+      </div>
     </div>
   </div>
-</div>
 
-<script>
-  const overlay   = document.getElementById('modal-overlay');
-  const addBtn    = document.getElementById('add-project-btn');
-  const cancelBtn = document.getElementById('modal-cancel');
-  const addProjBtn = document.getElementById('modal-add');
-  const grid      = document.getElementById('projects-grid');
+  <script>
+    const overlay = document.getElementById('modal-overlay');
+    const addBtn = document.getElementById('add-project-btn');
+    const cancelBtn = document.getElementById('modal-cancel');
+    const addProjBtn = document.getElementById('modal-add');
+    const grid = document.getElementById('projects-grid');
 
-  function openModal() { overlay.classList.add('open'); document.getElementById('p-name').focus(); }
-  function closeModal() {
-    overlay.classList.remove('open');
-    ['p-name','p-desc','p-tags','p-github','p-live'].forEach(id => document.getElementById(id).value = '');
-    document.getElementById('p-lang').value = 'Python';
-  }
+    function openModal() { overlay.classList.add('open'); document.getElementById('p-name').focus(); }
+    function closeModal() {
+      overlay.classList.remove('open');
+      ['p-name', 'p-desc', 'p-tags', 'p-github', 'p-live'].forEach(id => document.getElementById(id).value = '');
+      document.getElementById('p-lang').value = 'Python';
+    }
 
-  addBtn.addEventListener('click', openModal);
-  cancelBtn.addEventListener('click', closeModal);
-  overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
+    addBtn.addEventListener('click', openModal);
+    cancelBtn.addEventListener('click', closeModal);
+    overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
 
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-  addProjBtn.addEventListener('click', () => {
-    const name  = document.getElementById('p-name').value.trim();
-    const lang  = document.getElementById('p-lang').value;
-    const desc  = document.getElementById('p-desc').value.trim();
-    const tags  = document.getElementById('p-tags').value.split(',').map(t => t.trim()).filter(Boolean);
-    const gh    = document.getElementById('p-github').value.trim();
-    const live  = document.getElementById('p-live').value.trim();
+    addProjBtn.addEventListener('click', () => {
+      const name = document.getElementById('p-name').value.trim();
+      const lang = document.getElementById('p-lang').value;
+      const desc = document.getElementById('p-desc').value.trim();
+      const tags = document.getElementById('p-tags').value.split(',').map(t => t.trim()).filter(Boolean);
+      const gh = document.getElementById('p-github').value.trim();
+      const live = document.getElementById('p-live').value.trim();
 
-    if (!name) { document.getElementById('p-name').focus(); return; }
+      if (!name) { document.getElementById('p-name').focus(); return; }
 
-    const card = document.createElement('div');
-    card.className = 'project-card';
+      const card = document.createElement('div');
+      card.className = 'project-card';
 
-    const linkHtml = [
-      gh   ? `<a href="${gh}"   target="_blank" rel="noopener">GitHub</a>` : '',
-      live ? `<a href="${live}" target="_blank" rel="noopener">Live</a>`   : ''
-    ].join('');
+      const linkHtml = [
+        gh ? `<a href="${gh}"   target="_blank" rel="noopener">GitHub</a>` : '',
+        live ? `<a href="${live}" target="_blank" rel="noopener">Live</a>` : ''
+      ].join('');
 
-    const tagsHtml = tags.map(t => `<span class="tag">${t}</span>`).join('');
+      const tagsHtml = tags.map(t => `<span class="tag">${t}</span>`).join('');
 
-    card.innerHTML = `
+      card.innerHTML = `
       <div class="project-meta">
         <span class="project-lang">${lang}</span>
         <div class="project-links">${linkHtml}</div>
@@ -736,10 +797,10 @@
       ${tagsHtml ? `<div class="project-tags">${tagsHtml}</div>` : ''}
     `;
 
-    grid.insertBefore(card, addBtn.parentNode ? addBtn : grid.lastElementChild);
-    closeModal();
-  });
-</script>
+      grid.insertBefore(card, addBtn.parentNode ? addBtn : grid.lastElementChild);
+      closeModal();
+    });
+  </script>
 </body>
-</html>
 
+</html>
