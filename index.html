@@ -515,6 +515,21 @@
         transition: none;
       }
     }
+
+    .project-card {
+      position: relative;
+    }
+
+    .card-link::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+
+    .project-links a:not(.card-link) {
+      position: relative;
+      z-index: 1;
+    }
   </style>
 </head>
 
@@ -533,7 +548,7 @@
   <!-- HERO -->
   <div class="hero">
     <div class="hero-inner">
-      <div class="terminal-prompt">baxtermc.dev — Inspiring Baseball Analyst</div>
+      <div class="terminal-prompt">baxtermc.dev — Aspiring Baseball Analyst</div>
       <h1 class="hero-name">Daniel Baxter <br><span>McCarthy</span></h1>
       <p class="hero-bio">
         I build things for the web. Here you'll find projects I've worked on.
@@ -570,6 +585,8 @@
         <div class="project-tags">
         </div>
       </div>
+      <a class="card-link" href="https://github.com/Baxtermcc/milb-pitching-prospects" target="_blank"
+        rel="noopener">GitHub</a>
 
       <!-- Example project 2 -->
       <div class="project-card">
@@ -587,6 +604,8 @@
         <div class="project-tags">
         </div>
       </div>
+      <a class="card-link" href="https://github.com/Baxtermcc/force-plate-dashboard" target="_blank"
+        rel="noopener">GitHub</a>
 
       <!-- Example project 3 -->
       <div class="project-card">
@@ -606,6 +625,8 @@
         <div class="project-tags">
         </div>
       </div>
+      <a class="card-link" href="https://github.com/Baxtermcc/mlb-home-run-analysis" target="_blank"
+        rel="noopener">GitHub</a>
 
       <!-- Example project 4 -->
       <div class="project-card">
@@ -625,6 +646,8 @@
         <div class="project-tags">
         </div>
       </div>
+      <a class="card-link" href="https://github.com/Baxtermcc/scouting_reports" target="_blank"
+        rel="noopener">GitHub</a>
 
       <!-- Example project 5 -->
       <div class="project-card">
@@ -640,6 +663,8 @@
           Created for a Sports Stat internship.</div>
         <div class="project-tags"></div>
       </div>
+      <a class="card-link" href="https://github.com/Baxtermcc/hitting-analysis" target="_blank"
+        rel="noopener">GitHub</a>
 
 
     </div>
